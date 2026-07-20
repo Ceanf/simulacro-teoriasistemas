@@ -1,0 +1,303 @@
+/*==========================================
+  ESTILOS GENERALES
+==========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#eef2f7,#d9e7ff);
+
+    min-height:100vh;
+
+}
+
+
+/*==========================================
+ TARJETA
+==========================================*/
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    animation:fade .5s;
+
+}
+
+
+.card-header{
+
+    padding:30px;
+
+}
+
+
+.card-header h2{
+
+    font-weight:bold;
+
+}
+
+
+.card-header h4{
+
+    margin-top:10px;
+
+}
+
+
+.card-body{
+
+    padding:40px;
+
+}
+
+
+/*==========================================
+ PREGUNTA
+==========================================*/
+
+#preguntaBox{
+
+    min-height:260px;
+
+    animation:fade .4s;
+
+}
+
+
+#textoPregunta{
+
+    font-size:22px;
+
+    line-height:35px;
+
+    color:#333;
+
+    margin-bottom:25px;
+
+}
+
+
+/*==========================================
+ TEXTAREA
+==========================================*/
+
+textarea{
+
+    resize:none;
+
+    font-size:18px !important;
+
+    padding:18px !important;
+
+    border-radius:12px !important;
+
+    min-height:170px;
+
+    transition:.25s;
+
+}
+
+
+textarea:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 15px rgba(0,123,255,.3);
+
+}
+
+
+/*==========================================
+ BOTONES
+==========================================*/
+
+.btn{
+
+    border-radius:12px;
+
+    padding:12px 25px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.25s;
+
+}
+
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/*==========================================
+ PROGRESS
+==========================================*/
+
+.progress{
+
+    height:28px;
+
+    border-radius:20px;
+
+}
+
+
+.progress-bar{
+
+    font-size:15px;
+
+    font-weight:bold;
+
+}
+
+
+/*==========================================
+ CONTADOR
+==========================================*/
+
+#contador{
+
+    font-size:20px;
+
+}
+
+
+/*==========================================
+ CRONOMETRO
+==========================================*/
+
+#tiempo{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#dc3545;
+
+}
+
+
+/*==========================================
+ RESULTADOS
+==========================================*/
+
+.alert{
+
+    border-radius:15px;
+
+}
+
+
+.alert h2{
+
+    font-weight:bold;
+
+}
+
+
+.alert h4{
+
+    margin-top:15px;
+
+}
+
+
+/*==========================================
+ SCROLL
+==========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0d6efd;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+
+/*==========================================
+ ANIMACION
+==========================================*/
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*==========================================
+ RESPONSIVE
+==========================================*/
+
+@media(max-width:768px){
+
+    .card-body{
+
+        padding:20px;
+
+    }
+
+    #textoPregunta{
+
+        font-size:18px;
+
+        line-height:30px;
+
+    }
+
+    textarea{
+
+        min-height:140px;
+
+    }
+
+    .btn{
+
+        width:48%;
+
+    }
+
+}
